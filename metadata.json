@@ -1,0 +1,6 @@
+{
+  "name": "GourmetGo - Restaurant Order System",
+  "description": "A sleek and modern restaurant ordering system. Customers can browse the menu, select dine-in or takeaway, add items to their cart, and place orders. A secure, login-protected dashboard allows kitchen staff to view and manage incoming orders in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
